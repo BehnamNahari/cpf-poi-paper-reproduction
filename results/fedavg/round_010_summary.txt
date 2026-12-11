@@ -1,0 +1,12 @@
+FedAvg Evaluation Summary
+==================================================
+clients_evaluated: 121
+total_test_samples: 6853
+micro_loss: 9.460989593189684
+micro_acc_at_1: 0.0064205457578040415
+micro_acc_at_5: 0.025974025958805175
+micro_mrr: 0.020113446486522867
+macro_loss: 9.451510544594504
+macro_acc_at_1: 0.006083272704165474
+macro_acc_at_5: 0.029851522261946345
+macro_mrr: 0.021207364443534545

@@ -1,0 +1,15 @@
+Per-FedAvg Evaluation Summary
+==================================================
+checkpoint_round: 15
+adaptation_steps: 1
+adaptation_lr: 0.0001
+clients_evaluated: 121
+total_test_samples: 6853
+micro_loss: 9.325410099007275
+micro_acc_at_1: 0.007879760753437845
+micro_acc_at_5: 0.040566175870839806
+micro_mrr: 0.029296901678300322
+macro_loss: 9.189018147821013
+macro_acc_at_1: 0.007523246908902246
+macro_acc_at_5: 0.05381054426095397
+macro_mrr: 0.035393140170770485

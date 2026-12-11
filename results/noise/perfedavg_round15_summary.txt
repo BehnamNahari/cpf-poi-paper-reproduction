@@ -1,0 +1,17 @@
+Label: perfedavg_round15
+Checkpoint: J:\cpi_poi\checkpoints\perfedavg\round_015.pt
+Sequence file: J:\cpi_poi\data\processed\geolife\sequences\geolife_sequences.npz
+Clients evaluated: 121
+Total test samples: 6853
+
+Micro average
+Loss:   9.325459
+Acc@1:  0.009485
+Acc@5:  0.042609
+MRR:    0.030924
+
+Macro average
+Loss:   9.189832
+Acc@1:  0.011179
+Acc@5:  0.058133
+MRR:    0.039305

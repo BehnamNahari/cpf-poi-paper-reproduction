@@ -1,0 +1,21 @@
+CPF-POI Evaluation Summary
+==================================================
+
+Clients requested: 1
+Clients with test samples: 1
+Clients without test samples: 0
+Total test samples: 6
+
+Micro metrics (sample-weighted)
+-----------------------------------
+loss: 3.85380046
+acc1: 0.00000000
+acc5: 0.16666667
+mrr: 0.09753788
+
+Macro metrics (mean across clients with samples)
+---------------------------------------------
+loss: 3.85380046
+acc1: 0.00000000
+acc5: 0.16666667
+mrr: 0.09753788

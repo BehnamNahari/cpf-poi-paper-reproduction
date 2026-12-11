@@ -1,0 +1,26 @@
+CPF-POI Personalized Client Evaluation
+======================================================================
+Device: cuda
+Sequence file: J:\cpi_poi\data\noisy\geolife\sequences\geolife_distance_recovered_sequences_v2.npz
+Checkpoint root: J:\cpi_poi\checkpoints\cpf_poi\distance_recovered_v2_no_clustering_g1e4_controlled\clients
+Clients evaluated: 121
+Total test samples: 6853
+
+Micro average:
+Loss:   9.612262
+Acc@1:  0.021305
+Acc@5:  0.066394
+MRR:    0.049447
+
+Macro average:
+Loss:   9.285293
+Acc@1:  0.026341
+Acc@5:  0.067202
+MRR:    0.054705
+
+Performance by train-sample bin:
+    0-4 | clients= 12 | test=   13 | mean_train=2.50 | micro Acc@1=0.000000 | micro Acc@5=0.000000 | micro MRR=0.011094
+   5-19 | clients= 17 | test=   48 | mean_train=9.12 | micro Acc@1=0.041667 | micro Acc@5=0.125000 | micro MRR=0.102220
+  20-49 | clients= 16 | test=  137 | mean_train=32.00 | micro Acc@1=0.051095 | micro Acc@5=0.145985 | micro MRR=0.108311
+  50-99 | clients= 13 | test=  225 | mean_train=67.54 | micro Acc@1=0.004444 | micro Acc@5=0.048889 | micro MRR=0.030042
+   100+ | clients= 63 | test= 6430 | mean_train=405.92 | micro Acc@1=0.021151 | micro Acc@5=0.065008 | micro MRR=0.048555

@@ -1,0 +1,17 @@
+Label: random_recovered_round15
+Checkpoint: J:\cpi_poi\checkpoints\noise\random_recovered\round_015.pt
+Sequence file: J:\cpi_poi\data\noisy\geolife\sequences\geolife_random_recovered_sequences.npz
+Clients evaluated: 121
+Total test samples: 6853
+
+Micro average
+Loss:   9.608461
+Acc@1:  0.003940
+Acc@5:  0.021159
+MRR:    0.015708
+
+Macro average
+Loss:   9.640141
+Acc@1:  0.005191
+Acc@5:  0.027615
+MRR:    0.019326

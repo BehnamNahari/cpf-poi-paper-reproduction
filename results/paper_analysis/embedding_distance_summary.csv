@@ -1,0 +1,3 @@
+poi_id,within_cluster_pairs,within_cluster_mean_euclidean_distance,across_cluster_pairs,across_cluster_mean_euclidean_distance
+17425,2,0.11033677496016026,4,0.13239561580121517
+17599,2,0.10545764490962029,4,0.10726261883974075

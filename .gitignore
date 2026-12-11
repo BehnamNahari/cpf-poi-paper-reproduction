@@ -1,0 +1,49 @@
+# Python environments and generated interpreter files
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local research data, derived datasets, and trained model state
+data/
+checkpoints/
+**/checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.pkl
+*.pickle
+
+# Local-only backups, patch bundles, and editor/system files
+backups/
+cpf_poi_pipeline_fix/
+*.bak
+*.bak_*
+*.broken_v2
+*.before_no_clustering.bak
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+
+# Local project inventories and scratch/patch artifacts
+project_audit.txt
+project_files.csv
+project_inventory.txt
+project_tree.txt
+results_inventory.csv
+testt.py
+apply_cpf_poi_pipeline_fix.ps1
+rebuild_noisy_sequences_v2.ps1
+run_perfedavg_recovered_evaluation_v3.ps1
+results/paper_analysis/statistical_data.zip
+results/paper_analysis/*audit*.txt
+results/paper_analysis/*review*.txt
+results/all_summaries.txt

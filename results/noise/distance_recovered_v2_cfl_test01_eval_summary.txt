@@ -1,0 +1,17 @@
+Label: distance_recovered_v2_cfl_test01_eval
+Checkpoint: J:\cpi_poi\checkpoints\cfl\distance_recovered_v2_cfl_test01\cluster_001.pt
+Sequence file: J:\cpi_poi\data\noisy\geolife\sequences\geolife_distance_recovered_sequences_v2.npz
+Clients evaluated: 121
+Total test samples: 6853
+
+Micro average
+Loss:   9.360457
+Acc@1:  0.005107
+Acc@5:  0.027287
+MRR:    0.019659
+
+Macro average
+Loss:   9.300026
+Acc@1:  0.013101
+Acc@5:  0.033931
+MRR:    0.026998

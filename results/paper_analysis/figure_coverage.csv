@@ -1,0 +1,14 @@
+paper_item,status,scope_note
+5,Generated,GeoLife CDFs for Acc@1 and MRR under distance and random noise; available methods use the CPF local model
+6,Not reproduced,Paper Figure 6 is Gowalla-specific; no validated Gowalla experiment results are present
+7,Generated,Adaptive cluster-size distribution; cluster IDs treated as permutation-invariant
+8,Generated,"Same-POI Euclidean embedding distances within/across two clusters; stats={'clients': 4, 'poi_ids': [17425, 17599], 'within_cluster_pairs': 4, 'across_cluster_pairs': 8, 'within_cluster_mean_distance': 0.10789720993489027, 'across_cluster_mean_distance': 0.11982911732047796}"
+9,Partial,K=5/10/15 and gamma=1e-2/1e-3/1e-4/1e-5 available; paper K=20 and gamma=1e-6 are missing
+10,Partial,"Paper Figure 10 compares CPF-POI, FedAvg+Flashback, and FedAvg+GRU; only distance-noise level 1e4 exists locally and these baselines are absent"
+11,Proxy,GeoLife filesystem checkpoint timestamp intervals; paper Figure 11 measures Gowalla aggregation/convergence time
+GeoLife cohort,Variant,"124 train clients and 121 test clients, rather than the paper's 86 selected users"
+Table III,Compared,Paper CPF-POI GeoLife values compared with local metrics; local test cohort differs (121 vs 86)
+Table IV,Not reproduced,Exact paper-selected client IDs are not encoded in the project
+Table V,Partial,"Paper ablations use FedAvg/Per-FedAvg/CFL aggregation without clustering; the local no-clustering run is an individualized CPF variant, not those Table V rows"
+Baseline coverage,Partial,"FedAvg and Per-FedAvg use the CPF local model; paper's GRU/Flashback/DeepMove, CFL, PriRec, and PMF comparisons are absent"
+CFL baseline,Excluded,Saved CFL assignments are highly imbalanced and include non-converged runs

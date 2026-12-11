@@ -1,0 +1,8 @@
+method,rounds,checkpoint_interval_minutes
+CPF-POI clean,15,66.20009502569835
+CPF-POI distance,15,76.84195825258891
+CPF-POI random,15,69.10505978266399
+FedAvg distance,15,9.395237346490225
+FedAvg random,15,9.39972508351008
+Per-FedAvg distance,15,10.531158085664114
+Per-FedAvg random,15,10.867698939641317
