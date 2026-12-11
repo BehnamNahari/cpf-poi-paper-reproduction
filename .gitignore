@@ -44,6 +44,7 @@ apply_cpf_poi_pipeline_fix.ps1
 rebuild_noisy_sequences_v2.ps1
 run_perfedavg_recovered_evaluation_v3.ps1
 results/paper_analysis/statistical_data.zip
+results/paper_analysis/statistical_data/
 results/paper_analysis/*audit*.txt
 results/paper_analysis/*review*.txt
 results/all_summaries.txt
