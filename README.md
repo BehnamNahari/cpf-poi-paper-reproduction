@@ -192,5 +192,4 @@ vol. 36, no. 5, pp. 1843–1856, May 2024.
 [doi:10.1109/TKDE.2023.3312511](https://doi.org/10.1109/TKDE.2023.3312511).
 
 The paper and GeoLife dataset retain their respective copyrights and terms.
-This project currently has no repository-level software license; add one
-before accepting or redistributing contributions under an assumed license.
+This project is licensed under the MIT License; see LICENSE. The CPF-POI paper and GeoLife dataset are not covered by this license and remain subject to their respective copyrights and terms.
